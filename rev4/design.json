@@ -1,0 +1,42 @@
+{
+  "protocol": "REV4_PREREGISTRATION.md",
+  "stage": "development only",
+  "devSeeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "arms": [
+    "B",
+    "P",
+    "I",
+    "M",
+    "M_tf",
+    "M_mix",
+    "Shuffle",
+    "Order",
+    "Uniform",
+    "Psingle",
+    "Isingle",
+    "Bphase",
+    "Aphase",
+    "Bnone",
+    "Anone",
+    "Bconj",
+    "Aconj",
+    "Bshift",
+    "Ashift",
+    "A_shared",
+    "A_std"
+  ],
+  "pretrainedBaseline": "independently retrain B, compare to rev3",
+  "regime": "1pct_360ep",
+  "signal": "masked 5x16 complex pilot row",
+  "task": "Select P/I and M/M_tf using validation NMSE of composite snapshot only",
+  "budget": "348 rows/epoch, 88+22 windows",
+  "rawCostEstimate": "75 pretrain x 280s + 105 fine x 35s ~7h, before sensitivity and BG2",
+  "confirmation": "requires second freeze; no dev output selects B",
+  "rule": "same pre-registration. M masks one random slot, M_tf uses 50% chance of contiguous 8 bins only. M_mix shuffle whole tuples with loss weights. branch B is a regression test."
+}

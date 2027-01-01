@@ -1,0 +1,26 @@
+{
+  "12": {
+    "cut": 9.3,
+    "independent_null": 0.004915
+  },
+  "16": {
+    "cut": 7.5,
+    "independent_null": 0.00497
+  },
+  "20": {
+    "cut": 6.5,
+    "independent_null": 0.004825
+  },
+  "24": {
+    "cut": 5.9,
+    "independent_null": 0.0046525
+  },
+  "32": {
+    "cut": 5.2,
+    "independent_null": 0.0045775
+  },
+  "48": {
+    "cut": 4.4,
+    "independent_null": 0.0049575
+  }
+}

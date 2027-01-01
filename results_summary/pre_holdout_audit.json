@@ -1,0 +1,69 @@
+{
+  "holdout_lock_sha256": "406907b36b67c2a50c0843acc36f836564eff45cb5679f884ef9c75c06180d03",
+  "dev_choice": {
+    "M": "M_tf",
+    "S": "P",
+    "W": "sparse",
+    "L": "NAFlast"
+  },
+  "confirmation_plan": {
+    "seeds": 48,
+    "shards": 4,
+    "meets_planning": true,
+    "primary": [
+      "B",
+      "A_shared",
+      "M_tf",
+      "P",
+      "sparse",
+      "NAFlast"
+    ]
+  },
+  "counts": {
+    "n_confirm_seeds": 48,
+    "n_main_shards": 4,
+    "n_ood_shards": 4,
+    "main_trajs_4mob": 400,
+    "main_trajs_dual500": 80,
+    "main_trajs_static": 40,
+    "ood_trajs_4mob": 320,
+    "ood_trajs_dual500": 80,
+    "ood_trajs_static": 80,
+    "n_arms_total": 481,
+    "n_jobs_total": 156,
+    "n_jobs_main": 96,
+    "n_jobs_ood": 60
+  },
+  "all_481_arm_shas_verified": true,
+  "all_48_naf_inner_weights_verified": true,
+  "external_frozen_assets_verified": true,
+  "splits_nesting_calib_init_verified": true,
+  "seed_domains_disjoint_verified": true,
+  "total_distinct_seeds_checked": 134587,
+  "max_matlab_seed": 2661711872,
+  "max_matlab_seed_lt_2p32": true,
+  "label_unions": {
+    "dev_5_seeds": {
+      "n_seeds": 5,
+      "union_1pct_train": 435,
+      "union_1pct_val": 110,
+      "union_1pct_total": 539,
+      "union_5pct_train": 2031,
+      "union_5pct_val": 536,
+      "union_5pct_total": 2486,
+      "union_100pct_train": 10997,
+      "union_100pct_val": 7360
+    },
+    "confirm_48_seeds": {
+      "n_seeds": 48,
+      "union_1pct_train": 3520,
+      "union_1pct_val": 994,
+      "union_1pct_total": 4206,
+      "union_5pct_train": 9504,
+      "union_5pct_val": 4231,
+      "union_5pct_total": 10085,
+      "union_100pct_train": 11000,
+      "union_100pct_val": 11000
+    }
+  }
+}

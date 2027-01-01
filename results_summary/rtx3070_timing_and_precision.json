@@ -1,0 +1,120 @@
+{
+  "environment": {
+    "power_scheme": "\u7535\u6e90\u65b9\u6848 GUID: 52521609-efc9-4268-b9ba-67dea73f18b2  (\u91ce\u517d\u6a21\u5f0f)",
+    "nvidia_smi": "NVIDIA GeForce RTX 3070 Laptop GPU, 621.01, P5, 690 MHz, 53.28, 21.93 W",
+    "torch": "2.6.0+cu124",
+    "cuda": "12.4",
+    "opencl_device": "NVIDIA GeForce RTX 3070 Laptop GPU",
+    "batch_spec": "1 OTFS pilot window = 4 delay rows (4x4x5x16)",
+    "interleaved_reps": 1000,
+    "file_io_included": false
+  },
+  "complexity": {
+    "B_deploy_active_params": 400180,
+    "B_pretrain_active_params": 400178,
+    "B_full_ckpt_params": 441908,
+    "B_macs_per_window_4rows": 72916996,
+    "NAFlast_params": 384642,
+    "NAFlast_macs_per_window": 24461312,
+    "sparse_tuned_scalars": 3,
+    "peak_cuda_vram_mb": 29.33
+  },
+  "latency_ms": {
+    "B_fp16_cudagraph_gpu_only": {
+      "n": 1000,
+      "mean_ms": 0.33186,
+      "median_ms": 0.30555,
+      "p95_ms": 0.55775,
+      "p99_ms": 0.67105,
+      "min_ms": 0.2194,
+      "max_ms": 0.8391
+    },
+    "B_fp16_cudagraph_h2d_d2h": {
+      "n": 1000,
+      "mean_ms": 0.44745,
+      "median_ms": 0.41325,
+      "p95_ms": 0.68143,
+      "p99_ms": 0.86755,
+      "min_ms": 0.2741,
+      "max_ms": 1.1012
+    },
+    "B_fp16_eager_gpu": {
+      "n": 1000,
+      "mean_ms": 1.88229,
+      "median_ms": 1.7308,
+      "p95_ms": 2.8601,
+      "p99_ms": 3.73653,
+      "min_ms": 1.3082,
+      "max_ms": 4.7412
+    },
+    "B_fp32_notf32_gpu": {
+      "n": 1000,
+      "mean_ms": 1.64232,
+      "median_ms": 1.50335,
+      "p95_ms": 2.56685,
+      "p99_ms": 3.36375,
+      "min_ms": 1.022,
+      "max_ms": 4.0339
+    },
+    "B_fp32_cpu": {
+      "n": 1000,
+      "mean_ms": 3.84409,
+      "median_ms": 3.8118,
+      "p95_ms": 4.53975,
+      "p99_ms": 5.41519,
+      "min_ms": 2.7297,
+      "max_ms": 15.8445
+    },
+    "NAFlast_fp32_gpu": {
+      "n": 1000,
+      "mean_ms": 1.80542,
+      "median_ms": 1.6498,
+      "p95_ms": 2.72702,
+      "p99_ms": 3.72955,
+      "min_ms": 1.1499,
+      "max_ms": 4.1541
+    },
+    "sparse_cpu": {
+      "n": 1000,
+      "mean_ms": 0.18258,
+      "median_ms": 0.17965,
+      "p95_ms": 0.31438,
+      "p99_ms": 0.41682,
+      "min_ms": 0.05,
+      "max_ms": 0.6836
+    },
+    "mrc_opencl_fixed": {
+      "n": 1000,
+      "mean_ms": 0.48133,
+      "median_ms": 0.4446,
+      "p95_ms": 0.7157,
+      "p99_ms": 0.88495,
+      "min_ms": 0.2365,
+      "max_ms": 1.1259
+    }
+  },
+  "mrc_opencl_kernel_event_ms": {
+    "n": 1000,
+    "mean_ms": 0.1486,
+    "median_ms": 0.13005,
+    "p95_ms": 0.23762,
+    "p99_ms": 0.25908,
+    "min_ms": 0.11562,
+    "max_ms": 0.29184
+  },
+  "numerical_precision": {
+    "n_windows": 200,
+    "cpu_fp32_vs_cuda_fp32_notf32": {
+      "max_abs_elem_diff": 3.5762786865234375e-07,
+      "nmse_cpu_fp32": 0.2828343779247071,
+      "nmse_cuda_fp32": 0.2828343686904653
+    },
+    "deploy_fp16_vs_cuda_fp32_notf32": {
+      "max_abs_elem_diff": 0.0013092756271362305,
+      "p99_abs_elem_diff": 0.0005585894105024636,
+      "nmse_deploy_fp16": 0.2827665749874375,
+      "max_rel_sig2_thr_diff": 6.426731456139275e-05,
+      "sig2_den_branch_flips_out_of_200": 0
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "neg1_wildcard_ANY_rejected": {
+    "passed": true,
+    "error": "[REV3 STRICT SHA ABORT] Wildcard/invalid expected_sha rejected for kind=jepa_ckpt: 'ANY'"
+  },
+  "neg2_same_length_tamper_rejected": {
+    "passed": true,
+    "bytes": 1787838,
+    "error": "[REV3 SHA-256 MISMATCH ABORT] kind=jepa_ckpt path=D:\\otfs_jepa_v2_rev4_tvt\\tmp\\neg_controls\\worker\\copy_ref.pt bytes=1787838 expected=7f4649"
+  },
+  "neg3_hot_cache_mutation_rejected": {
+    "passed": true,
+    "error": "[REV3 SHA-256 MISMATCH ABORT] kind=jepa_ckpt path=D:\\otfs_jepa_v2_rev4_tvt\\tmp\\neg_controls\\worker\\copy_ref.pt bytes=1787838 expected=7f4649"
+  },
+  "neg4_false_ack_detected_and_excluded": {
+    "passed": true,
+    "crc_false": [
+      [
+        "A_fused_s0",
+        2,
+        1,
+        1
+      ]
+    ]
+  },
+  "neg5_duplicate_tb_rejected": {
+    "passed": true
+  },
+  "neg6_missing_tb_rejected": {
+    "passed": true
+  },
+  "neg7_pilotgap_violation_rejected": {
+    "passed": true
+  },
+  "neg8_frame_tb_mismatch_rejected": {
+    "passed": true
+  },
+  "neg9_hand_calculated_ci_exact": {
+    "passed": true,
+    "delta": 25.00000000000002,
+    "abs_err": 0.0
+  },
+  "neg10_zero_delivery_ci_rejected": {
+    "passed": true,
+    "exc": "AssertionError"
+  },
+  "neg11_unsorted_groups_rejected": {
+    "passed": true
+  }
+}

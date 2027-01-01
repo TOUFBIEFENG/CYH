@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+*.asv
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Local private files (never commit or push)
+_private_local_only/
+
